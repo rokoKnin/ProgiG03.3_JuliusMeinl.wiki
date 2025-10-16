@@ -7,5 +7,3 @@ Tim: <TG03.3>
 Julius Meinl
 
 Nastavnik: Vlado Sruk
-
-`Julius Meinl`
